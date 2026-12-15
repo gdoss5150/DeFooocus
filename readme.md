@@ -1,3 +1,26 @@
+# DeFooocus · DWD maintenance fork
+
+**Local review only.** This is a fork of [ehristoforu/DeFooocus](https://github.com/ehristoforu/DeFooocus), derived from [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus). The [GPLv3 license](LICENSE) and [third-party notices](ldm_patched/licenses-3rd) remain in place. Models and other downloads may have separate terms. No endorsement is implied.
+
+The original pinned dependencies include known advisories. Do not expose this application to the internet. The launcher can install packages and download large model files. This fork is separate from the phone-based [DRIP studio](https://github.com/gdoss5150/dwd-drip-visualizer6.3). No automatic integration is enabled.
+
+## Review the fork without downloading models
+
+```sh
+python3 -m unittest discover -s tests
+python3 -m compileall -q entry_with_update.py launch.py
+```
+
+The compatibility launcher now opens the local revision without Git updates. Update separately through reviewed commits. The Dockerfile uses the build context so that it includes the same changes. Only build from a clean, tracked source export. Verify the dependency set and GPU environment before attempting a launch. The Compose port binds to loopback on the host.
+
+[Architecture](docs/ARCHITECTURE.md) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+## Inherited upstream guide
+
+The material below describes upstream releases. External binaries, remote changes, installation commands and support links refer to upstream projects. They have not been tested for this fork. Keep the fork remote when updating.
+
+---
+
 <h1><center><img src="assets/favicon.png" width="48px" style="display: inline">DeFooocus</center></h1>
 
 
